@@ -1,6 +1,6 @@
 # VEX High Stakes autonomous code (Team 8800T)
 
-Autonomous programs and control code for the Team 8800T Desert Titans robot in VRC High Stakes (2024-25), written in C++ with VEXcode. I wrote them with a teammate and documented them in the team's programming notebook.
+Autonomous programs and control code for the Team 8800T Desert Titans robot in VRC High Stakes (2024-25), written in C++ with VEXcode. I carried over coding techniques from my previous lead programmer while independently testing and developing the odometry equations and code from scratch. Throughout this process, I documented all my work in the team's programming notebook.
 
 The robot won the Arizona state championship (Skills and Teamwork awards) and reached division eliminations and won the Judges Award at the VEX World Championship.
 
